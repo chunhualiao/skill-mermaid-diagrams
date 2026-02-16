@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+*.tmp
+*.log
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Scratch
+scratch/
+test-output/
+
+# Build artifacts
+*.skill
+dist/
+build/
